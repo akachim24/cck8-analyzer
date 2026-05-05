@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+*.png
+*.xlsx
+*.pptx
+*.pdf
+.DS_Store
+.streamlit/
